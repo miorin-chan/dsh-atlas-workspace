@@ -6,14 +6,14 @@ private: false
 description: 'Workspace switching, file browsing, title badges, and default Agent presets.'
 license: MIT
 engines:
-  dsh: '>=0.2.2-rc.5'
+  dsh: '>=0.2.3-alpha.4'
   node: '^22.18.0 || >=24.11.0'
 plugins:
   - name: '@miorin/dsh-workspace-switcher'
-    spec: 0.1.1
+    spec: link:../dsh-workspace-switcher
     enabled: true
   - name: '@miorin/dsh-preview-file-navigation'
-    spec: 0.1.1
+    spec: link:../dsh-preview-file-navigation
     enabled: true
   - name: '@miorin/dsh-workspace-title-badge'
     spec: 0.1.1

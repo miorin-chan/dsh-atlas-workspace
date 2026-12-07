@@ -36,7 +36,7 @@
     "docs/verification.md"
   ],
   "engines": {
-    "dsh": ">=0.2.2-rc.5",
+    "dsh": ">=0.2.3-alpha.4",
     "node": "^22.18.0 || >=24.11.0"
   },
   "scripts": {
@@ -50,8 +50,8 @@
     "prepublishOnly": "dsh-aggregate verify-release . && npm run build"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis": "4.1.0",
-    "@deepseek-ai/dsh-client-ui-primitives": "0.2.2-rc.5",
+    "@deepseek-ai/cordis": "4.2.0-alpha.3",
+    "@deepseek-ai/dsh-client-ui-primitives": "0.2.3-alpha.4",
     "@miorin/dsh-aggregate": "0.1.0",
     "@types/node": "22.20.5",
     "esbuild": "0.28.2",
@@ -91,8 +91,8 @@
   "dependencies": {
     "@miorin/dsh-workspace-title-badge": "0.1.1",
     "@miorin/dsh-workspace-default-preset": "0.1.1",
-    "@miorin/dsh-workspace-switcher": "0.1.1",
-    "@miorin/dsh-preview-file-navigation": "0.1.1"
+    "@miorin/dsh-workspace-switcher": "link:../dsh-workspace-switcher",
+    "@miorin/dsh-preview-file-navigation": "link:../dsh-preview-file-navigation"
   },
   "publishConfig": {
     "access": "public"

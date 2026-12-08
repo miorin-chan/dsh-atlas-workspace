@@ -1,23 +1,23 @@
 # Any new workspace-facing feature belongs in this aggregate. Add its package,
 # then install its pinned version and run `npm run build` and `npm run check`.
 name: '@miorin/dsh-atlas-workspace'
-version: 0.2.0
+version: 0.2.2
 private: false
 description: 'Workspace switching, file browsing, title badges, and default Agent presets.'
 license: MIT
 engines:
-  dsh: '>=0.2.3-alpha.4'
+  dsh: '>=0.2.3-alpha.4 <0.2.4-0'
   node: '^22.18.0 || >=24.11.0'
 plugins:
   - name: '@miorin/dsh-workspace-switcher'
-    spec: link:../dsh-workspace-switcher
+    spec: 0.1.3
     enabled: true
   - name: '@miorin/dsh-preview-file-navigation'
-    spec: link:../dsh-preview-file-navigation
+    spec: 0.1.3
     enabled: true
   - name: '@miorin/dsh-workspace-title-badge'
-    spec: 0.1.1
+    spec: 0.1.3
     enabled: true
   - name: '@miorin/dsh-workspace-default-preset'
-    spec: 0.1.1
+    spec: 0.1.3
     enabled: true

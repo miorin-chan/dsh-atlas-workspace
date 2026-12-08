@@ -9,17 +9,17 @@ importers:
   .:
     dependencies:
       '@miorin/dsh-preview-file-navigation':
-        specifier: 0.1.1
-        version: 0.1.1
+        specifier: 0.1.2
+        version: 0.1.2
       '@miorin/dsh-workspace-default-preset':
-        specifier: 0.1.1
-        version: 0.1.1
+        specifier: 0.1.2
+        version: 0.1.2
       '@miorin/dsh-workspace-switcher':
-        specifier: 0.1.1
-        version: 0.1.1
+        specifier: 0.1.2
+        version: 0.1.2
       '@miorin/dsh-workspace-title-badge':
-        specifier: 0.1.1
-        version: 0.1.1
+        specifier: 0.1.2
+        version: 0.1.2
     devDependencies:
       '@deepseek-ai/cordis':
         specifier: 4.1.0
@@ -223,20 +223,20 @@ packages:
     engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
 
-  '@miorin/dsh-preview-file-navigation@0.1.1':
-    resolution: {integrity: sha512-/COTrDlppMcyZXeDJNNiz78UU/j/dle+yYvIYqcnOKhcva0PxtVXAFB3ROehz6c8Dra2GlAS26jgTixmjfwqpw==}
+  '@miorin/dsh-preview-file-navigation@0.1.2':
+    resolution: {integrity: sha512-Y6tIsQIVXrnv3AsLv+DvKtOBPIL+1r8pGerrM+DqiaQ4zjCWj/2XSJA/GrwBoVTU+PgH90NFXyN+WCDsSvO/Mw==}
     engines: {dsh: '>=0.2.2-rc.5'}
 
-  '@miorin/dsh-workspace-default-preset@0.1.1':
-    resolution: {integrity: sha512-O1GhOtEHrGFdrZMwOUPDGZgk93X0MbrVsC0Ev+NFIPeeFF9Bc+ys7rZy18y6v1IBUX7ItnHwU/B78Vx2ioi5kA==}
+  '@miorin/dsh-workspace-default-preset@0.1.2':
+    resolution: {integrity: sha512-OdjUXirKcf2dGSyj0KK+oomHsQm1grueKKXFVkPts+DlCVAhTPlK4xLO1rDkzNpHo2lJtUGhFV0a0tWP0Mtnxg==}
     engines: {dsh: '>=0.2.2-rc.3'}
 
-  '@miorin/dsh-workspace-switcher@0.1.1':
-    resolution: {integrity: sha512-DqTxABy8RY6V9MlyBsSMQyghpbkGuJPW7qblqU31xCtZVCluH3JEFK6pxrR/QGuw7oVqXwgGK4nga0p8yMyUWA==}
+  '@miorin/dsh-workspace-switcher@0.1.2':
+    resolution: {integrity: sha512-iv4W205QNkPNU+aGnOYe9MYSdXXXglTMhhdwjZYjae1e7qiZfpLi9ke1A4Yb4DprueP9cam0b1tNJi6ESU3j2Q==}
     engines: {dsh: '>=0.2.2-rc.3'}
 
-  '@miorin/dsh-workspace-title-badge@0.1.1':
-    resolution: {integrity: sha512-cdffo3A0dwVUWS+rKmPsgnR23PUGfkamIGp7/QfLCcDGHpO45h7GvVnNdmggoJTEGiMTnqyDtvMOhTUQKWG7wg==}
+  '@miorin/dsh-workspace-title-badge@0.1.2':
+    resolution: {integrity: sha512-lxzLNhxdcFPo5rVAx4ztAkRyZZ0h9A9QcXWn+iwgjRpjGBx5Z3KZG681W5jFNS922YlXqgwclu5mdDSOvezVXQ==}
     engines: {dsh: '>=0.2.2-rc.3'}
 
   '@standard-schema/spec@1.1.0':
@@ -351,13 +351,13 @@ snapshots:
 
   '@miorin/dsh-aggregate@0.1.0': {}
 
-  '@miorin/dsh-preview-file-navigation@0.1.1': {}
+  '@miorin/dsh-preview-file-navigation@0.1.2': {}
 
-  '@miorin/dsh-workspace-default-preset@0.1.1': {}
+  '@miorin/dsh-workspace-default-preset@0.1.2': {}
 
-  '@miorin/dsh-workspace-switcher@0.1.1': {}
+  '@miorin/dsh-workspace-switcher@0.1.2': {}
 
-  '@miorin/dsh-workspace-title-badge@0.1.1': {}
+  '@miorin/dsh-workspace-title-badge@0.1.2': {}
 
   '@standard-schema/spec@1.1.0': {}
 

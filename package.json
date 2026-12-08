@@ -1,7 +1,6 @@
 {
   "name": "@miorin/dsh-atlas-workspace",
-  "version": "0.2.0",
-  "private": false,
+  "version": "0.2.1",
   "license": "MIT",
   "description": "Workspace switching, file browsing, title badges, and default Agent presets.",
   "type": "module",
@@ -36,7 +35,7 @@
     "docs/verification.md"
   ],
   "engines": {
-    "dsh": ">=0.2.2-rc.5",
+    "dsh": ">=0.2.2-rc.5 <0.2.3-0",
     "node": "^22.18.0 || >=24.11.0"
   },
   "scripts": {

@@ -9,24 +9,24 @@ importers:
   .:
     dependencies:
       '@miorin/dsh-preview-file-navigation':
-        specifier: 0.1.3
-        version: 0.1.3
+        specifier: link:../dsh-preview-file-navigation
+        version: link:../dsh-preview-file-navigation
       '@miorin/dsh-workspace-default-preset':
-        specifier: 0.1.3
-        version: 0.1.3
+        specifier: link:../dsh-workspace-default-preset
+        version: link:../dsh-workspace-default-preset
       '@miorin/dsh-workspace-switcher':
-        specifier: 0.1.3
-        version: 0.1.3
+        specifier: link:../dsh-workspace-switcher
+        version: link:../dsh-workspace-switcher
       '@miorin/dsh-workspace-title-badge':
-        specifier: 0.1.3
-        version: 0.1.3
+        specifier: link:../dsh-workspace-title-badge
+        version: link:../dsh-workspace-title-badge
     devDependencies:
       '@deepseek-ai/cordis':
-        specifier: 4.2.0-alpha.3
-        version: 4.2.0-alpha.3
+        specifier: 4.2.0-alpha.4
+        version: 4.2.0-alpha.4
       '@deepseek-ai/dsh-client-ui-primitives':
-        specifier: 0.2.3-alpha.4
-        version: 0.2.3-alpha.4(@deepseek-ai/cordis@4.2.0-alpha.3)
+        specifier: 0.3.0-alpha.1
+        version: 0.3.0-alpha.1(@deepseek-ai/cordis@4.2.0-alpha.4)
       '@miorin/dsh-aggregate':
         specifier: 0.1.0
         version: 0.1.0
@@ -42,25 +42,25 @@ importers:
 
 packages:
 
-  '@deepseek-ai/cordis@4.2.0-alpha.3':
-    resolution: {integrity: sha512-ouJHIPn844K9kHUsqy48NDlzdHjZtX+tOrqUkPVcNwo5MJ/p7K495Mc3/W3w491TlUlDKl42oFUoq4ykERnKnw==}
+  '@deepseek-ai/cordis@4.2.0-alpha.4':
+    resolution: {integrity: sha512-B9ccNvb1Kni11GvTuKKio+lw0MMnkGwBwLu2EC3z2l/CfxQyRdPntkUHgLtgvqSSfWo1OqB2hkFLHveIGRyX5g==}
     hasBin: true
     peerDependencies:
-      '@deepseek-ai/cordis-plugin-include': ~1.2.0-alpha.3
-      '@deepseek-ai/cordis-plugin-loader': ~1.2.0-alpha.3
+      '@deepseek-ai/cordis-plugin-include': ~1.2.0-alpha.4
+      '@deepseek-ai/cordis-plugin-loader': ~1.2.0-alpha.4
     peerDependenciesMeta:
       '@deepseek-ai/cordis-plugin-include':
         optional: true
       '@deepseek-ai/cordis-plugin-loader':
         optional: true
 
-  '@deepseek-ai/cosmokit@1.10.0-alpha.3':
-    resolution: {integrity: sha512-QA2nUuwjTq+K5898sZ3N3xSyxXRX2Skr00saAKTpFF9Vk0WlT5xD8TxntW5Ic2LY1jm7kovfqwG6kEiwy8/kDA==}
+  '@deepseek-ai/cosmokit@1.10.0-alpha.4':
+    resolution: {integrity: sha512-6Eh0eYtMG3tEn0lvwqG5IR7t2itMDtVL+/KhUKzIKEZq0l1ctJRyNH232LHSQxgQlDkySrs9IX4Is8mxGJS0cg==}
 
-  '@deepseek-ai/dsh-client-ui-primitives@0.2.3-alpha.4':
-    resolution: {integrity: sha512-wKT/QrJ+z9NDk3bVqnAo9nH/yr5GnodlQikV8HeTFz6kc+4vms48kYI/zEgcIS8c6jInIm8nNEoCoudN5PHS5Q==}
+  '@deepseek-ai/dsh-client-ui-primitives@0.3.0-alpha.1':
+    resolution: {integrity: sha512-fm24PbkbwFifP8xum8HAcDhtOixEa3drh+zHjkNNCnCGjVgkfKwMDRnseluLR3LDQAsGJmTYRzL7KeWhIBhFhg==}
     peerDependencies:
-      '@deepseek-ai/cordis': ~4.2.0-alpha.3
+      '@deepseek-ai/cordis': ~4.2.0-alpha.4
 
   '@esbuild/aix-ppc64@0.28.2':
     resolution: {integrity: sha512-XExcO+dvLKvVtNTibSTBej1NCAbaGhWn9Ww1ZPx80qsahhPFe/8jgWP0IchNe0F3HwkU7n8ejhH8bjonqht8mQ==}
@@ -223,22 +223,6 @@ packages:
     engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
 
-  '@miorin/dsh-preview-file-navigation@0.1.3':
-    resolution: {integrity: sha512-AbfY4ViZsU1QK6fvmV3o7PBuwPeGFI5YxRaqbnK2Zi41sIs7JBLaHvJW03TTNziH/3jdr3Dg1DMzmpIpjz+49Q==}
-    engines: {dsh: '>=0.2.3-alpha.4 <0.2.4-0'}
-
-  '@miorin/dsh-workspace-default-preset@0.1.3':
-    resolution: {integrity: sha512-XIjue0dlNvgOTU9K6KERyzBAosikFOH/M9CxjloU4aeZ5reqZB/PSZJLDnz12952IennmpoLdE776aQ3utwi7g==}
-    engines: {dsh: '>=0.2.3-alpha.4 <0.2.4-0'}
-
-  '@miorin/dsh-workspace-switcher@0.1.3':
-    resolution: {integrity: sha512-P8sUyEijirfsp5tbkESdsEaex3mcr2dThKYMK1eCGFoV53zgaGajQnzc2nAzf9LrN2aFX4w1Z0EMJ7BkQTLEvA==}
-    engines: {dsh: '>=0.2.3-alpha.4 <0.2.4-0'}
-
-  '@miorin/dsh-workspace-title-badge@0.1.3':
-    resolution: {integrity: sha512-rNjDvGafZq/tEl+MbQ3C8vPvuZ+S36r9sb+yUR07L2UfCHHmPkURE7jcnFJqV5FLYyUvi5jXY9ei6jP2SMsuzw==}
-    engines: {dsh: '>=0.2.3-alpha.4 <0.2.4-0'}
-
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
@@ -260,16 +244,16 @@ packages:
 
 snapshots:
 
-  '@deepseek-ai/cordis@4.2.0-alpha.3':
+  '@deepseek-ai/cordis@4.2.0-alpha.4':
     dependencies:
-      '@deepseek-ai/cosmokit': 1.10.0-alpha.3
+      '@deepseek-ai/cosmokit': 1.10.0-alpha.4
       '@standard-schema/spec': 1.1.0
 
-  '@deepseek-ai/cosmokit@1.10.0-alpha.3': {}
+  '@deepseek-ai/cosmokit@1.10.0-alpha.4': {}
 
-  '@deepseek-ai/dsh-client-ui-primitives@0.2.3-alpha.4(@deepseek-ai/cordis@4.2.0-alpha.3)':
+  '@deepseek-ai/dsh-client-ui-primitives@0.3.0-alpha.1(@deepseek-ai/cordis@4.2.0-alpha.4)':
     dependencies:
-      '@deepseek-ai/cordis': 4.2.0-alpha.3
+      '@deepseek-ai/cordis': 4.2.0-alpha.4
 
   '@esbuild/aix-ppc64@0.28.2':
     optional: true
@@ -350,14 +334,6 @@ snapshots:
     optional: true
 
   '@miorin/dsh-aggregate@0.1.0': {}
-
-  '@miorin/dsh-preview-file-navigation@0.1.3': {}
-
-  '@miorin/dsh-workspace-default-preset@0.1.3': {}
-
-  '@miorin/dsh-workspace-switcher@0.1.3': {}
-
-  '@miorin/dsh-workspace-title-badge@0.1.3': {}
 
   '@standard-schema/spec@1.1.0': {}
 

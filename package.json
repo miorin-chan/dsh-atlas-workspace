@@ -1,6 +1,6 @@
 {
   "name": "@miorin/dsh-atlas-workspace",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "license": "MIT",
   "description": "Workspace switching, file browsing, title badges, and default Agent presets.",
   "type": "module",
@@ -91,7 +91,7 @@
     "@miorin/dsh-preview-file-navigation": "0.1.4",
     "@miorin/dsh-workspace-default-preset": "0.1.4",
     "@miorin/dsh-workspace-switcher": "0.1.4",
-    "@miorin/dsh-workspace-title-badge": "0.1.4"
+    "@miorin/dsh-workspace-title-badge": "0.1.5"
   },
   "publishConfig": {
     "access": "public"

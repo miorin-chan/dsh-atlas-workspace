@@ -18,8 +18,8 @@ importers:
         specifier: 0.1.4
         version: 0.1.4
       '@miorin/dsh-workspace-title-badge':
-        specifier: 0.1.4
-        version: 0.1.4
+        specifier: 0.1.5
+        version: 0.1.5
     devDependencies:
       '@deepseek-ai/cordis':
         specifier: 4.2.1
@@ -235,8 +235,8 @@ packages:
     resolution: {integrity: sha512-uS2mY6D4egm5dG63wEgMTnUCj5VBIRECpJ07vpqHWL9jAjPBZ7sxWit7eos2SHp2rdIBfOIANFxA/b3NgGq4Dw==}
     engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
 
-  '@miorin/dsh-workspace-title-badge@0.1.4':
-    resolution: {integrity: sha512-a0XYYBIqWr+5mKetazXWwePJPYbLTppjPKLX2rqSNFlC8/wCjt+DagkJUUNekY6Vu/ZeeAZbAaKOLYZmayCdoA==}
+  '@miorin/dsh-workspace-title-badge@0.1.5':
+    resolution: {integrity: sha512-kGVCa6j7YCmFGGnxby87lkiulsLfBlQ18bWt44PmeR8vK2WuOXbKg0bBCbaW8iG5aSFN5JqZfC4DWX/jgEeD0g==}
     engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
 
   '@standard-schema/spec@1.1.0':
@@ -357,7 +357,7 @@ snapshots:
 
   '@miorin/dsh-workspace-switcher@0.1.4': {}
 
-  '@miorin/dsh-workspace-title-badge@0.1.4': {}
+  '@miorin/dsh-workspace-title-badge@0.1.5': {}
 
   '@standard-schema/spec@1.1.0': {}
 

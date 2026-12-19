@@ -4,19 +4,16 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-overrides:
-  '@miorin/dsh-workspace-after-archive@0.1.0': link:../dsh-workspace-after-archive
-
 importers:
 
   .:
     dependencies:
       '@miorin/dsh-preview-file-navigation':
-        specifier: 0.1.4
-        version: 0.1.4
+        specifier: 0.1.5
+        version: 0.1.5
       '@miorin/dsh-workspace-after-archive':
-        specifier: link:../dsh-workspace-after-archive
-        version: link:../dsh-workspace-after-archive
+        specifier: 0.1.0
+        version: 0.1.0
       '@miorin/dsh-workspace-default-preset':
         specifier: 0.1.4
         version: 0.1.4
@@ -229,9 +226,13 @@ packages:
     engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
 
-  '@miorin/dsh-preview-file-navigation@0.1.4':
-    resolution: {integrity: sha512-FHiaf6pFwqvb1EtPZj6bN1ItDV3hK1OdDT7sLFuToiAkpC84vhq2FjfeiLh7MvPnmZ5ISZaAu710iONAFFr20A==}
+  '@miorin/dsh-preview-file-navigation@0.1.5':
+    resolution: {integrity: sha512-zUOMFBO6+KyduqIw+PlrNijjUlypb+4y54EHJFucgUO5wikFaJ7ZmWWbVIFv67W2boRJHVSEMTZayHLJbm26tw==}
     engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
+
+  '@miorin/dsh-workspace-after-archive@0.1.0':
+    resolution: {integrity: sha512-LDa9h+sOqbDpBV4i+2xDQCAzpqovqH7c0fD+2fiunfMiO3RKwftsrFlc15HYouJJXpHOQa4rlIAtJ+M+n3pNow==}
+    engines: {dsh: '>=0.3.0-rc.4 <0.3.1-0'}
 
   '@miorin/dsh-workspace-default-preset@0.1.4':
     resolution: {integrity: sha512-U6t8R4jYnYccEWLggelNUNZ0lKRAhGS/vQ+SoX7jvhQHE3dgYnPKt0OYBKDh5cGPFxseW8FOqiexILQ4UrtFJQ==}
@@ -357,7 +358,9 @@ snapshots:
 
   '@miorin/dsh-aggregate@0.1.1': {}
 
-  '@miorin/dsh-preview-file-navigation@0.1.4': {}
+  '@miorin/dsh-preview-file-navigation@0.1.5': {}
+
+  '@miorin/dsh-workspace-after-archive@0.1.0': {}
 
   '@miorin/dsh-workspace-default-preset@0.1.4': {}
 

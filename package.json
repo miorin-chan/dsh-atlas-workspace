@@ -1,6 +1,6 @@
 {
   "name": "@miorin/dsh-atlas-workspace",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "license": "MIT",
   "description": "Switch workspaces, browse files, show workspace badges, set default Agent presets, and stay in the same workspace after archiving.",
   "type": "module",
@@ -90,7 +90,7 @@
     }
   },
   "dependencies": {
-    "@miorin/dsh-preview-file-navigation": "0.1.4",
+    "@miorin/dsh-preview-file-navigation": "0.1.5",
     "@miorin/dsh-workspace-default-preset": "0.1.4",
     "@miorin/dsh-workspace-switcher": "0.1.4",
     "@miorin/dsh-workspace-title-badge": "0.1.5",

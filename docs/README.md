@@ -9,7 +9,7 @@
   在新会话页点击工作区标签即可切换。
 - 点击左侧会话列表下方的工作区名称，即可[浏览、搜索和预览文件](../../dsh-preview-file-navigation/README.zh.md)。
 - 侧栏使用单列表时，[在会话标题旁查看工作区名](../../dsh-workspace-title-badge/README.zh.md)。
-  右键侧栏工作区，在 **默认** 菜单里[为新会话设置 Agent preset](../../dsh-workspace-default-preset/README.zh.md)。
+  右键侧栏工作区，在 **默认** 菜单里[为新会话设置智能体预设](../../dsh-workspace-default-preset/README.zh.md)。
 - 在本窗口单独归档当前会话后，[在原工作区开始新对话](../../dsh-workspace-after-archive/README.zh.md)。
   DSH 会保留可复用的草稿。归档其他会话或全部归档时，插件不会打开新对话。
 
@@ -26,7 +26,7 @@
 | `@miorin/dsh-workspace-switcher` | 会话检索、最近会话切换、工作区树与新会话工作区选择 | `workspace-switcher` |
 | `@miorin/dsh-preview-file-navigation` | 浏览和搜索当前工作目录，在右侧栏打开内置预览 | `dsh-preview-file-navigation` |
 | `@miorin/dsh-workspace-title-badge` | 会话标题旁的工作区标题标签 | `workspace-title-badge` |
-| `@miorin/dsh-workspace-default-preset` | 每个工作区一个默认 Agent preset | `workspace-default-preset` |
+| `@miorin/dsh-workspace-default-preset` | 每个工作区一个默认智能体预设 | `workspace-default-preset` |
 | `@miorin/dsh-workspace-after-archive` | 归档后留在工作区 | `dsh-workspace-after-archive` |
 
 `dsh-session-sounds`、`dsh-close-shortcuts` 等只与会话或界面有关，不属于工作区范围；

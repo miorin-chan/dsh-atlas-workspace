@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Plan modulaire d’amélioration des espaces de travail",
-    "description": "Recherchez des sessions, changez d’espace de travail et parcourez les fichiers avec aperçu. Les étiquettes à côté des titres de session indiquent l’espace de travail. Définissez un preset d’agent par défaut pour chaque espace.",
+    "description": "Recherchez des sessions, changez d’espace, prévisualisez les fichiers, affichez le nom de l’espace et choisissez un préréglage d’agent par défaut. Restez dans le même espace après avoir archivé la session en cours.",
     "detail": "docs/DETAIL.fr.md"
   }
 }

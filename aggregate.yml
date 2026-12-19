@@ -3,10 +3,10 @@
 name: '@miorin/dsh-atlas-workspace'
 version: 0.2.4
 private: false
-description: 'Workspace switching, file browsing, title badges, and default Agent presets.'
+description: 'Switch workspaces, browse files, show workspace badges, set default Agent presets, and stay in the same workspace after archiving.'
 license: MIT
 engines:
-  dsh: '>=0.3.0-alpha.1 <0.3.1-0'
+  dsh: '>=0.3.0-rc.4 <0.3.1-0'
   node: '^22.18.0 || >=24.11.0'
 plugins:
   - name: '@miorin/dsh-workspace-switcher'
@@ -20,4 +20,7 @@ plugins:
     enabled: true
   - name: '@miorin/dsh-workspace-default-preset'
     spec: 0.1.4
+    enabled: true
+  - name: '@miorin/dsh-workspace-after-archive'
+    spec: 0.1.0
     enabled: true

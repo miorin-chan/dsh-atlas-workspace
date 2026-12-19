@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Workspace Modular Improvement Plan",
-    "description": "Session search, workspace switching, file browsing and preview, workspace badges beside session titles, and default Agent presets per workspace.",
+    "description": "Find sessions, switch workspaces, preview files, show workspace badges, and set default Agent presets. Stay in the same workspace after archiving the current session.",
     "detail": "docs/DETAIL.en.md"
   }
 }

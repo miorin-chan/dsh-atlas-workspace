@@ -2,7 +2,7 @@
   "name": "@miorin/dsh-atlas-workspace",
   "version": "0.2.4",
   "license": "MIT",
-  "description": "Workspace switching, file browsing, title badges, and default Agent presets.",
+  "description": "Switch workspaces, browse files, show workspace badges, set default Agent presets, and stay in the same workspace after archiving.",
   "type": "module",
   "keywords": [
     "deepseek-harness",
@@ -35,7 +35,7 @@
     "docs/verification.md"
   ],
   "engines": {
-    "dsh": ">=0.3.0-alpha.1 <0.3.1-0",
+    "dsh": ">=0.3.0-rc.4 <0.3.1-0",
     "node": "^22.18.0 || >=24.11.0"
   },
   "scripts": {
@@ -67,13 +67,15 @@
         "@miorin/dsh-workspace-switcher",
         "@miorin/dsh-preview-file-navigation",
         "@miorin/dsh-workspace-title-badge",
-        "@miorin/dsh-workspace-default-preset"
+        "@miorin/dsh-workspace-default-preset",
+        "@miorin/dsh-workspace-after-archive"
       ],
       "defaults": {
         "@miorin/dsh-workspace-switcher": true,
         "@miorin/dsh-preview-file-navigation": true,
         "@miorin/dsh-workspace-title-badge": true,
-        "@miorin/dsh-workspace-default-preset": true
+        "@miorin/dsh-workspace-default-preset": true,
+        "@miorin/dsh-workspace-after-archive": true
       }
     },
     "client": {
@@ -91,7 +93,8 @@
     "@miorin/dsh-preview-file-navigation": "0.1.4",
     "@miorin/dsh-workspace-default-preset": "0.1.4",
     "@miorin/dsh-workspace-switcher": "0.1.4",
-    "@miorin/dsh-workspace-title-badge": "0.1.5"
+    "@miorin/dsh-workspace-title-badge": "0.1.5",
+    "@miorin/dsh-workspace-after-archive": "0.1.0"
   },
   "publishConfig": {
     "access": "public"

@@ -8,12 +8,14 @@ const runtime = createAggregateClient({
     "@miorin/dsh-preview-file-navigation",
     "@miorin/dsh-workspace-title-badge",
     "@miorin/dsh-workspace-default-preset",
+    "@miorin/dsh-workspace-after-archive",
   ],
   defaults: {
     "@miorin/dsh-workspace-switcher": true,
     "@miorin/dsh-preview-file-navigation": true,
     "@miorin/dsh-workspace-title-badge": true,
     "@miorin/dsh-workspace-default-preset": true,
+    "@miorin/dsh-workspace-after-archive": true,
   },
 })
 

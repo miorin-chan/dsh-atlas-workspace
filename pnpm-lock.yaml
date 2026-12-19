@@ -4,6 +4,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  '@miorin/dsh-workspace-after-archive@0.1.0': link:../dsh-workspace-after-archive
+
 importers:
 
   .:
@@ -11,6 +14,9 @@ importers:
       '@miorin/dsh-preview-file-navigation':
         specifier: 0.1.4
         version: 0.1.4
+      '@miorin/dsh-workspace-after-archive':
+        specifier: link:../dsh-workspace-after-archive
+        version: link:../dsh-workspace-after-archive
       '@miorin/dsh-workspace-default-preset':
         specifier: 0.1.4
         version: 0.1.4

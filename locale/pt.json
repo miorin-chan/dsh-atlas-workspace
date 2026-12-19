@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Plano modular de melhorias para os espaços de trabalho",
-    "description": "Busque sessões, alterne entre espaços de trabalho e navegue pelos arquivos com prévia. As etiquetas ao lado dos títulos das sessões indicam o espaço de trabalho. Defina um preset de agente padrão para cada espaço.",
+    "description": "Busque sessões, alterne entre espaços de trabalho, visualize arquivos, exiba etiquetas e defina uma predefinição de agente por espaço. Ao arquivar a sessão atual, você continua no mesmo espaço.",
     "detail": "docs/DETAIL.pt.md"
   }
 }

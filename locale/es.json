@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Plan modular de mejora de los espacios de trabajo",
-    "description": "Busca sesiones, cambia de espacio de trabajo y explora archivos con vista previa. Las etiquetas junto a los títulos de sesión indican el espacio de trabajo. Puedes elegir un preset de agente predeterminado para cada espacio.",
+    "description": "Busca sesiones, cambia de espacio de trabajo, previsualiza archivos, muestra etiquetas y elige el ajuste predeterminado del agente por espacio. Al archivar la sesión actual, sigues en el mismo espacio.",
     "detail": "docs/DETAIL.es.md"
   }
 }
